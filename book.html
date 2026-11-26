@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#9b26b6" />
+  <meta name="description" content="A special birthday book with memories, a card, a song, a video, and a letter." />
+  <title>Your Birthday Book · A Little Book of You</title>
+  <link rel="icon" href="assets/birthday-cake.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="content.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body class="book-page-site">
+  <div class="background-grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a href="index.html" class="brand" aria-label="Back to the welcome page"><span class="brand__star">✳</span> the little things <span class="brand__period">.</span></a>
+    <a href="index.html" class="back-home-link">← Back to the beginning</a>
+  </header>
+  <main id="top">
+    <section class="memory memory--standalone" id="memory-book" aria-label="Interactive birthday book">
+<div class="book-controls-top">
+        <div class="book-controls-top__badge"><span class="book-controls-top__dot"></span> FRANCINE’S BIRTHDAY BOOK</div>
+        <div class="chapter-select-wrap"><label for="chapter-select">JUMP TO</label><select id="chapter-select" aria-label="Jump to a chapter"><option value="0">The beginning</option></select><span aria-hidden="true">⌄</span></div>
+      </div>
+
+      <div class="book-layout">
+        <button class="turn-btn turn-btn--prev" id="prev-page" type="button" aria-label="Previous page"><span aria-hidden="true">←</span></button>
+        <div class="book-viewport">
+          <div class="book" id="book" aria-label="Interactive flip book" aria-live="polite">
+            <div class="book-page book-page--left" id="book-left"></div>
+            <div class="book-page book-page--right" id="book-right"></div>
+            <div class="book__spine" aria-hidden="true"></div>
+          </div>
+        </div>
+        <button class="turn-btn turn-btn--next" id="next-page" type="button" aria-label="Next page"><span aria-hidden="true">→</span></button>
+      </div>
+      <div class="book-bottom">
+        <div class="book-bottom__help"><span class="book-bottom__help-icon">↔</span><span id="swipe-instruction">Use the arrows or keyboard to turn pages</span></div>
+        <div class="book-bottom__progress"><div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div><span class="page-counter" id="page-counter">01 – 02 / 20</span></div>
+      </div>
+    </section>
+  </main>
+  <dialog id="photo-dialog" class="photo-dialog" aria-label="Photo viewer">
+    <button type="button" class="photo-dialog__close" id="close-photo" aria-label="Close photo">×</button>
+    <img id="photo-dialog-img" alt="Enlarged memory" />
+    <p id="photo-dialog-caption"></p>
+  </dialog>
+  <dialog id="birthday-card-dialog" class="birthday-card-dialog" aria-label="Birthday card">
+    <div class="birthday-card-dialog__inner">
+      <div class="birthday-card-dialog__heading">A LITTLE CARD · JUST FOR YOU</div>
+      <img id="birthday-card-image" alt="A special birthday card" />
+      <button type="button" id="close-birthday-card" class="birthday-card-dialog__close" aria-label="Close birthday card">×</button>
+    </div>
+  </dialog>
+</body>
+</html>
