@@ -160,7 +160,7 @@
           // Local file previews cannot reliably provide the HTTP Referer YouTube requires.
           player = `<div class="video-placeholder"><div class="video-placeholder__play">▶</div><strong>Matt's birthday greeting for Francine</strong><small>Open this book through your published GitHub Pages URL to play the video here.</small><div style="margin-top:14px">${watchLink}</div></div>`;
         } else {
-          //player = `<iframe src="${youtubeEmbedSrc}" title="Matt's birthday greeting for Francine" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe><p style="text-align:center;font-size:12px;margin:10px 0 0;line-height:1.5">Having trouble playing it? ${watchLink}</p>`;
+          player = `<iframe src="${youtubeEmbedSrc}" title="Matt's birthday greeting for Francine" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe><p style="text-align:center;font-size:12px;margin:10px 0 0;line-height:1.5">Having trouble playing it? ${watchLink}</p>`;
         }
         return `<div class="page page--video"><div class="page__eyebrow">SOMETHING FROM THE HEART</div><h2 class="page__title">A little video,<br><em>just for you.</em></h2><p class="video-copy">Press play, and listen with your heart. This is one of the things I really wanted to share with you.</p><div class="video-frame">${player}</div><div class="photo-note" style="margin-top: 23px;"><b>ONE LITTLE THING</b>You can come back to this message whenever you like.</div>${pageFooter(n)}</div>`;
       }
